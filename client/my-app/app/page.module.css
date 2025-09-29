@@ -1,3 +1,13 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  row-gap: 60px;
+}
+
+.main-2 {
+  row-gap: 35px;
+}
+
 .button-container {
     display: flex;
     flex-direction: row;
@@ -39,7 +49,6 @@
   display: flex;
   flex-direction: column;
   row-gap: 100px;
-  margin-top: 100px;
 }
 
 .title {
@@ -64,14 +73,14 @@
   border: 1px solid black;
   border-radius: 15px;
   background-color: rgb(137, 63, 206);
-  border-color: rgb(137, 63, 206);;
+  border-color: rgb(137, 63, 206);
   font-size: 30px;
   color: rgb(215, 210, 210);
 }
 
 .button-yes:active {
   background-color: rgb(84, 37, 128);
-  border-color: rgb(84, 37, 128);;
+  border-color: rgb(84, 37, 128);
 }
 
 @keyframes typewriter {
@@ -92,11 +101,53 @@
   }
 }
 
-.hui {
-  font-size: 350px;
-  color: blueviolet;
+.pictures-main-container {
   display: flex;
-  justify-self: center;
-  align-self: center;
-  text-align: center;
+  flex-direction: column;
+  row-gap: 50px;
+  align-items: center;
+}
+
+.pictures-container {
+  display: flex;
+  flex-direction: row;
+  column-gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  border: 1px solid rgb(215, 210, 210);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.card p {
+  color: rgb(215, 210, 210);
+  font-size: 18px;
+}
+
+.pictures {
+  width: 320px;
+  height: 220px;
+  border-radius: 20px;
+}
+
+.button-reg {
+  width: 200px;
+  height: 70px;
+  border: 1px solid black;
+  border-radius: 20px;
+  font-size: 16px;
+  background-color: rgb(137, 63, 206);
+  border-color: rgb(137, 63, 206);
+  color: rgb(215, 210, 210);
+  font-size: 18px;
+}
+
+.button-reg:active {
+  background-color: rgb(84, 37, 128);
+  border-color: rgb(84, 37, 128);
 }
